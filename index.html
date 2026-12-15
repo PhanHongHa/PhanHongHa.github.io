@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CompanyAgent Drive</title>
+<meta name="description" content="CompanyAgent Drive — công cụ cá nhân chuyển video bản tin đã duyệt qua Google Drive để đăng lên mạng xã hội.">
+<style>
+  :root { --bg: #ffffff; --fg: #1d2330; --muted: #5b6576; --accent: #2f6fde; --card: #f4f6fa; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14171d; --fg: #e8ebf1; --muted: #9aa4b5; --accent: #7aa7ff; --card: #1d222b; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  .card { background: var(--card); border-radius: 12px; padding: 16px 20px; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
+  ol, ul { padding-left: 1.3rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>CompanyAgent Drive</h1>
+  <p class="sub">Công cụ cá nhân, phi thương mại · A personal, non-commercial tool</p>
+
+  <div class="card">
+    <p><b>CompanyAgent Drive</b> là thành phần trong dự án cá nhân <b>CompanyAgent</b> của chủ trang này. Nó chuyển các video
+    bản tin ngắn <b>đã được chủ sở hữu duyệt</b> qua Google Drive của chính chủ sở hữu, để một tác vụ tự động đăng lên
+    các trang mạng xã hội của chủ sở hữu (Facebook Page, TikTok).</p>
+    <p lang="en"><i>CompanyAgent Drive moves short news videos, approved by the owner, through the owner's own Google Drive so
+    an automated job can publish them to the owner's social media pages.</i></p>
+  </div>
+
+  <h2>Cách hoạt động · How it works</h2>
+  <ol>
+    <li>Chủ sở hữu duyệt video trên máy của mình; ứng dụng tải video và chú thích vào thư mục <code>CompanyAgent</code> trong Google Drive của chủ sở hữu.</li>
+    <li>Một tác vụ tự động đọc thư mục đó, đăng video lên trang của chủ sở hữu rồi ghi lại kết quả.</li>
+  </ol>
+
+  <h2>Quyền truy cập Google · Google access</h2>
+  <ul>
+    <li>Chỉ dùng quyền <code>drive.file</code>: ứng dụng <b>chỉ thấy các tệp và thư mục do chính nó tạo</b>, không đọc được tệp khác trong Google Drive.</li>
+    <li>Dùng địa chỉ email chỉ để hiển thị tài khoản nào đang được kết nối.</li>
+    <li>Ứng dụng không dành cho người dùng khác và không thu thập dữ liệu của người khác.</li>
+  </ul>
+
+  <p><a href="privacy.html">Chính sách quyền riêng tư · Privacy Policy</a></p>
+
+  <footer>Liên hệ · Contact: <a href="https://github.com/PhanHongHa">github.com/PhanHongHa</a></footer>
+</main>
+</body>
+</html>
